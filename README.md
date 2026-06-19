@@ -214,9 +214,3 @@ Revenue increased by 14%. (Source: annual_report.pdf, Page 12)
 - Add answer evaluation metrics and citation confidence scoring.
 - Add Docker and CI workflows.
 
-## Author
-
-Developed by Adarsh Bhoja  
-Email: [adarshboja70@gmail.com](mailto:adarshboja70@gmail.com)  
-Phone: 7013650721  
-AI Engineering Internship Assignment
